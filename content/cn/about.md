@@ -26,19 +26,17 @@
 
 - [袁凡](https://yuanfan.rbind.io/)
 
-<!-- - [冯晓东](https://www.fxd.name/) -->
+- [土木坛子老师](https://tumutanzi.com/)
 
+- [王云子](https://wangyunzi.com/)
+  
 - [逄金吉](https://jinjipang.com/cn/)
 
 - [谢益辉](https://yihui.org/)
 
 - [于淼](https://yufree.cn/)
 
-<!-- - [张晶](https://kristenjz.github.io/) -->
-
 - [吴诗涛](https://shitao.netlify.app/)
-
-<!-- - [tianheg](https://github.com/tianheg) -->
 
 - [黄湘云](https://xiangyun.rbind.io/)
 
