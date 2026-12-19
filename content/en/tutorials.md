@@ -6,7 +6,7 @@
 ## Programming Basics
 - [Practical Programming Introduction Guide](https://intro2code.hongtaoh.com/)
   - Mainly covers GitHub, Git, HTML, Markdown, CSS
-- [How to Build a Personal Website from Scratch for Free](/cn/2024/03/22/personal-website-tutorial/)
+- [How to Build a Personal Website from Scratch for Free](/en/2024/03/22/personal-website-tutorial/)
 - [Python Basic Data Processing and Visualization](/en/2022/10/05/wrangling/)
 - [Web Scraping Basic Tutorial](https://github.com/hongtaoh/webscraping-tutorial)
 - [SQL Simple Tutorial](/cn/2024/10/05/sql/)
@@ -20,13 +20,13 @@
 ## Basic Machine Learning
 - [Hierarchical Clustering](/en/2022/08/24/hier_cluster/)
 - [K-Nearest Neighbors](/en/2022/09/26/knn/)
-- [Logistic Regression](/cn/2023/04/24/lr/)
+- [Logistic Regression](/en/2023/04/24/lr/)
 - [K-Means Algorithm Explained](/cn/2024/07/05/k-means/)
 
 ## Deep Learning & Artificial Intelligence
 - [Understanding Neural Networks](/en/2022/05/11/3blue1brown-nn/)
-- [Building a Neural Network from Scratch](/cn/2023/04/26/nn/)
-- [A Brief Introduction to BERT Models, Vector Representations, Vector Search, Vector Databases, API Development, API Interfaces, Parallel Computing, RAG, Next.js, React.js, LangChain](/cn/2025/03/16/bert/)
+- [Building a Neural Network from Scratch](/en/2023/04/26/nn/)
+- [A Brief Introduction to BERT Models, Vector Representations, Vector Search, Vector Databases, API Development, API Interfaces, Parallel Computing, RAG, Next.js, React.js, LangChain](/en/2025/03/16/bert/)
 - [Building a Language Model from Scratch (Part 1): Introduction to Large Language Models](/cn/2025/07/18/llm/)
 - [Building a Language Model from Scratch (Part 2): Text Data Processing Methods](/cn/2025/07/20/llm/)
 - [Reinforcement Learning from Human Feedback](https://github.com/hongtaoh/TriFetch_Code)
@@ -41,7 +41,7 @@
 - [Softmax Derivative](/en/2022/11/03/softmax-derivative/)
 - [Log Derivative](/en/2022/11/28/log-derivative/)
 - [Non-Square Matrix Multiplication](/en/2022/12/12/matrix-multiplication/)
-- [A Gentle Introduction to Calculus](/cn/2023/02/26/calculus/)
+- [A Gentle Introduction to Calculus](/en/2023/02/26/calculus/)
 - [Knowledge About the Natural Exponential](/cn/2024/03/23/e/)
 
 ## Statistics

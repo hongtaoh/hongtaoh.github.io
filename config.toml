@@ -138,3 +138,26 @@ hasCJKLanguage = true
       name = "学习"
       url = "/learn/"
       weight = 3
+
+  [languages.ko]
+    languageName = "한국어"
+    languageCode = "ko-kr"
+    weight = 3
+    title = "Hongtao Hao"
+    contentDir = "content/ko"
+
+    [languages.ko.params]
+      description = "Hongtao Hao의 개인 웹사이트"
+      licenseURL = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko"
+
+    [languages.ko.taxonomies]
+      tag = "tags"
+      category = "categories"
+
+    [languages.ko.permalinks]
+      blog = "/:year/:month/:day/:slug/"
+
+    [[languages.ko.menu.main]]
+      name = "블로그"
+      url = "/blog/"
+      weight = 1
