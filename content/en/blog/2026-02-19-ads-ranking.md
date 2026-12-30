@@ -10,7 +10,7 @@ tags: ML
 
 We are building an Ads ranking ML system from scratch. 
 
-The basic idea is this: think about Facebook or Instagram. The platform has millions of ads to show, but it needs algorithms to decide which ads to show. Why? Because, if it shows you ads randomly, you'll get annoyed and leave the platform, let alone clicking the ads and purchasing. What Meat wants:
+The basic idea is this: think about Facebook or Instagram. The platform has millions of ads to show, but it needs algorithms to decide which ads to show. Why? Because, if it shows you ads randomly, you'll get annoyed and leave the platform, let alone clicking the ads and purchasing. What Meta wants:
 
 - You keep happy and like the ads, and even better, click it and make the purchase.
 - Advertisers are happy and make money and keep putting ads on Meta. 

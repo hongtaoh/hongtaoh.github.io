@@ -156,8 +156,14 @@ hasCJKLanguage = true
 
     [languages.ko.permalinks]
       blog = "/:year/:month/:day/:slug/"
+      books = "/:year/:month/:day/:slug/"
 
     [[languages.ko.menu.main]]
       name = "블로그"
       url = "/blog/"
       weight = 1
+
+    [[languages.ko.menu.main]]
+      name = "독서"
+      url = "/books/"
+      weight = 2

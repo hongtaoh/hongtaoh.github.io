@@ -24,8 +24,19 @@
             {{/* Link to this page's translation if there is one; otherwise to that language's homepage */}}
             {{ $lang := .Lang }}
             {{ $url := .Lang | relURL }}
+            {{ $found := false }}
             {{ range $.Translations }}
-              {{ if eq .Lang $lang }}{{ $url = .RelPermalink }}{{ end }}
+              {{ if eq .Lang $lang }}{{ $url = .RelPermalink }}{{ $found = true }}{{ end }}
+            {{ end }}
+            {{/* Korean book posts live in /books/ while the Chinese originals live in /blog/: match them by file name */}}
+            {{ if and (not $found) $.IsPage $.File (in (slice "blog" "books") $.Section) }}
+              {{ $other := cond (eq $.Section "books") "blog" "books" }}
+              {{ $path := printf "/%s/%s" $other $.File.ContentBaseName }}
+              {{ range $.Sites }}
+                {{ if eq .Language.Lang $lang }}
+                  {{ with .GetPage $path }}{{ $url = .RelPermalink }}{{ end }}
+                {{ end }}
+              {{ end }}
             {{ end }}
             <a href="{{ $url }}">{{ .LanguageName }}</a>
           {{ end }}
